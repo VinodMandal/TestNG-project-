@@ -1,0 +1,1 @@
+{"uuid":"9ff4ca49-e9de-43ef-856f-228141678b6b","name":"Com.testcase.HomepgaeTest.setup","children":["55c337fb-9752-41fb-b1e2-ffdfa56ada71"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1772029416528,"stop":1772029426731}],"afters":[],"start":1772029416528,"stop":1772029426733}

@@ -1,0 +1,1 @@
+{"uuid":"897df617-59e3-468a-a8e7-52424393e9cf","name":"Com.testcase.Logintest.Setup","children":["d630b9cb-1375-4f7e-8d68-c2de188ad018"],"description":"","befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1771066682814,"stop":1771066685625}],"afters":[],"start":1771066682813,"stop":1771066685625}
